@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent"
+
+    android:orientation="vertical"
+
+    android:padding="24dp">
+
+
+
+    <EditText
+
+        android:id="@+id/etBill"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:hint="Сумма счёта"
+
+        android:inputType="numberDecimal"
+
+        android:layout_marginBottom="12dp"/>
+
+
+
+    <EditText
+
+        android:id="@+id/etTip"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:hint="Процент чаевых (по умолчанию 15)"
+
+        android:inputType="number"
+
+        android:layout_marginBottom="12dp"/>
+
+
+
+    <EditText
+
+        android:id="@+id/etPeople"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:hint="Количество человек (по умолчанию 1)"
+
+        android:inputType="number"
+
+        android:layout_marginBottom="16dp"/>
+
+
+
+    <RadioGroup
+
+        android:id="@+id/rgRounding"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:layout_marginBottom="16dp">
+
+
+
+        <RadioButton
+
+            android:id="@+id/rbFloor"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="Округление вниз"/>
+
+
+
+        <RadioButton
+
+            android:id="@+id/rbCeil"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="Округление вверх"/>
+
+
+
+        <RadioButton
+
+            android:id="@+id/rbRound"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="До ближайшего целого"
+
+            android:checked="true"/>
+
+
+
+    </RadioGroup>
+
+
+
+    <Button
+
+        android:id="@+id/btnCalculate"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:text="Рассчитать"
+
+        android:layout_marginBottom="16dp"/>
+
+
+
+    <TextView
+
+        android:id="@+id/tvResult"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:textSize="16sp"
+
+        android:lineSpacingExtra="6dp"/>
+
+
+
+</LinearLayout>
+
